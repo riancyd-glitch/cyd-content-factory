@@ -1,0 +1,10 @@
+node_modules/
+out/
+out-v1/
+preview/
+*.mp4
+*.mp3
+*.log
+*.bak*
+.env
+.env.*
